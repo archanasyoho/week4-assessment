@@ -1,0 +1,26 @@
+﻿experiment,temperature,top_p,run,response
+temperature,0,0.95,1,Welcome to the team! We are thrilled to help you accomplish your goals and make your daily routine a breeze.
+temperature,0,0.95,2,"Welcome to the app, and thank you for trusting us to help you reach your goals. We are thrilled to be part of your productivity journey!"
+temperature,0,0.95,3,Welcome aboard! We are thrilled to help you accomplish your goals and make every day more efficient.
+temperature,0,0.95,4,Welcome aboard! We are thrilled to help you accomplish your goals and make every day more efficient.
+temperature,0,0.95,5,Welcome aboard! We are thrilled to help you accomplish your goals and make your daily workflow a breeze.
+temperature,0.7,0.95,1,"Welcome to the platform, and thank you for trusting us to help streamline your day. We are excited to help you stay organized and reach your goals effortlessly!"
+temperature,0.7,0.95,2,Welcome aboard! We are thrilled to help you accomplish your goals and make every day more efficient.
+temperature,0.7,0.95,3,Welcome aboard! We are thrilled to help you get organized and achieve your goals.
+temperature,0.7,0.95,4,"Welcome to the app, and thank you for trusting us to help you reach your goals. We are thrilled to be part of your journey toward a more organized and productive day!"
+temperature,0.7,0.95,5,Welcome aboard! We are thrilled to help you accomplish your goals and make every day more efficient.
+temperature,1.2,0.95,1,Welcome aboard! We are thrilled to help you accomplish your goals and make every day more efficient.
+temperature,1.2,0.95,2,Welcome aboard! We are thrilled to help you accomplish your goals and make every day more efficient.
+temperature,1.2,0.95,3,Welcome to your new productivity hub! We are thrilled to help you accomplish your goals and make every day a success.
+temperature,1.2,0.95,4,"Welcome to our community, and thank you for trusting us to help you reach your goals. We are thrilled to be part of your productivity journey and cannot wait to see what you achieve!"
+temperature,1.2,0.95,5,Welcome to your new productivity hub! We are thrilled to help you accomplish your goals and make every day more efficient.
+top_p,0.7,0.3,1,Welcome aboard! We are thrilled to help you accomplish your goals and make every day more efficient.
+top_p,0.7,0.3,2,"Welcome to our community, and thank you for trusting us to help you reach your goals. We are thrilled to be part of your productivity journey and cannot wait to see what you achieve!"
+top_p,0.7,0.3,3,"Welcome to your new productivity hub, we are thrilled to have you on board. Get ready to streamline your workflow and achieve your goals with ease!"
+top_p,0.7,0.3,4,Welcome to your new productivity hub! We are so excited to help you check off your goals and make every day a success.
+top_p,0.7,0.3,5,Welcome aboard! We are thrilled to help you accomplish your goals and make every day more efficient.
+top_p,0.7,0.95,1,Welcome aboard! We are thrilled to help you accomplish your goals and make every day more efficient.
+top_p,0.7,0.95,2,Welcome aboard! We are thrilled to help you accomplish your goals and make every day more efficient.
+top_p,0.7,0.95,3,Welcome to your new productivity hub! We are so excited to help you organize your day and achieve your goals.
+top_p,0.7,0.95,4,Welcome aboard! We are thrilled to help you accomplish your goals and make your daily workflow a breeze.
+top_p,0.7,0.95,5,Welcome to your new productivity hub! We are so excited to help you crush your goals and make every day more efficient.

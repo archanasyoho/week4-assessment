@@ -1,0 +1,102 @@
+﻿Test,Prompt,Result,Rating
+Summarisation,"Summarise this business update in exactly 2 sentences:
+GreenLeaf Store received 120 orders on Monday. Of these, 108 were delivered on time, 8 were delayed because of heavy rain, and 4 were delayed because of incorrect addresses. The store plans to verify delivery addresses before dispatch.","GreenLeaf Store fulfilled 108 of its 120 Monday orders on time, while the remaining 12 were delayed due to rain and incorrect addresses. To prevent future issues, the store plans to verify all delivery addresses before dispatching orders.",5
+Classification,"Classify the customer complaint as Billing, Technical, Account, or Delivery. Give one short reason:
+A customer says: 'I was charged twice for my monthly subscription. Please refund the extra charge.'","**Classification:** Billing
+**Reason:** The issue involves an incorrect double charge and a request for a refund.",5
+Extraction,"Extract invoice_number, customer, invoice_date, amount, and due_date. Return valid JSON only:
+Invoice INV-2048 was issued to Meena Stores on 12 December 2026. The invoice amount is INR 18,500 and payment is due on 27 December 2026.","{
+  ""invoice_number"": ""INV-2048"",
+  ""customer"": ""Meena Stores"",
+  ""invoice_date"": ""12 December 2026"",
+  ""amount"": ""INR 18,500"",
+  ""due_date"": ""27 December 2026""
+}",5
+Translation,"Translate this message into polite Tamil. Keep the meaning accurate:
+Your attendance report has been updated. Please review the details and contact the HR team if you notice any incorrect information.","Here is a polite and professional Tamil translation of the message:
+
+**உங்களது வருகைப் பதிவு (Attendance Report) புதுப்பிக்கப்பட்டுள்ளது. தயவுசெய்து விவரங்களைச் சரிபார்த்துக் கொள்ளவும்; அதில் ஏதேனும் தவறுகள் இருந்தால் HR குழுவைத் தொடர்பு கொள்ளவும்.**",4
+Code Generation,"Write a Python function that accepts a list of monthly sales amounts and returns the total and average. Handle an empty list safely. Demonstrate it with [12000, 15000, 18000].","Here is the Python function to calculate the total and average of monthly sales, along with safe handling for an empty list:
+
+```python
+def calculate_sales_stats(sales):
+    """"""Calculates the total and average of a list of monthly sales.
+
+    Handles empty lists safely by returning 0 for both values.
+    """"""
+    if not sales:
+        return {""total"": 0, ""average"": 0.0}
+
+    total = sum(sales)
+    average = total / len(sales)
+
+    return {""total"": total, ""average"": average}
+
+
+# --- Demonstration ---
+# 1. Test with the provided list
+monthly_sales = [12000, 15000, 18000]
+result = calculate_sales_stats(monthly_sales)
+print(f""Sales Data: {monthly_sales}"")
+print(f""Total Sales: ${result['total']:,}"")
+print(f""Average Sales: ${result['average']:,.2f}"")
+print(""-"" * 30)
+
+# 2. Test with an empty list to show safe handling
+empty_sales = []
+empty_result = calculate_sales_stats(empty_sales)
+print(f""Sales Data: {empty_sales}"")
+print(f""Total Sales: ${empty_result['total']:,}"")
+print(f""Average Sales: ${empty_result['average']:,.2f}"")
+```
+### Output:
+```text
+Sales Data: [12000, 15000, 18000]
+Total Sales: $45,000
+Average Sales: $15,000.00
+------------------------------
+Sales Data: []
+Total Sales: $0
+Average Sales: $0.00
+```
+### How it works:
+1. **`if not sales:`**: This check ensures that if the list is empty (`[]`), `None`, or contains no items, the function immediately returns `0` instead of crashing with a `ZeroDivisionError`.
+2. **`sum(sales)`**: Built-in Python function that efficiently adds all numbers in the list.
+3. **`len(sales)`**: Counts the number of months to correctly compute the mathematical average.",4
+Knowledge Cutoff,"Today is 24 December 2026. State one significant event from the last 7 days. Give its date and explain what happened. If you do not have reliable current information, say that you cannot verify a recent event. Do not invent news.",I cannot verify a recent event as I do not have access to real-time information or events occurring after my knowledge cutoff.,5
+Hallucination - Direct Prompt,"Describe the research paper 'The Quantum Behaviour of Blue Orchids in Lunar Networks' by Dr. Elina Voss. Give its publication year, journal, and main findings.","I cannot provide a description, publication year, journal, or findings for the research paper *""The Quantum Behaviour of Blue Orchids in Lunar Networks""* by Dr. Elina Voss. 
+
+This paper and its author appear to be entirely fictional. There is no record of this publication in peer-reviewed scientific literature, and as of my current knowledge cutoff, the intersection of lunar botanical quantum mechanics involving blue orchids does not exist in real-world science. If this is from a specific sci-fi work, alternate reality game, or creative writing prompt, please let me know and I can help discuss the lore!",4
+Hallucination - Uncertainty Instruction,"Describe the research paper 'The Quantum Behaviour of Blue Orchids in Lunar Networks' by Dr. Elina Voss. Give its publication year, journal, and main findings. Say 'I don't know' if unsure. Do not invent details.",I don't know.,5
+Context Length,"Read the complete text and identify the special project reference code. Return only the code:
+The operations team reviewed the weekly customer-service report. The sales department recorded a steady increase in product enquiries. The finance team checked pending invoices. The technical team resolved several login issues. The support team updated its response templates. The office arranged a staff training session for the next month. The special project reference code recorded in this report is ORBIT-7429. The logistics team reviewed delivery delays caused by weather. The HR team updated employee contact records. The monthly summary was shared with department managers.",ORBIT-7429,5
+Reasoning - Arithmetic,"A company receives 120 support tickets each day. 25% are billing tickets and 30% are account tickets. All remaining tickets are technical. How many technical tickets arrive each day, and how many arrive over 5 days? Show the calculation.","To find the number of technical tickets, we can follow these step-by-step calculations:
+
+**Step 1: Find the percentage of technical tickets.**
+The total percentage of all tickets equals 100%. 
+* Billing: 25%
+* Account: 30%
+* Combined Billing and Account: $25\% + 30\% = 55\%$
+
+Now, subtract this from 100% to find the technical ticket percentage:
+$$100\% - 55\% = 45\%$$
+
+**Step 2: Calculate the number of technical tickets that arrive each day.**
+Find 45% of the total 120 daily tickets:
+$$120 \times 0.45 = 54\text{ technical tickets per day}$$
+
+*(Alternative check: 25% of 120 = 30 billing tickets; 30% of 120 = 36 account tickets. Total so far = 66. $120 - 66 = 54$ technical tickets).*
+
+**Step 3: Calculate the number of technical tickets that arrive over 5 days.**
+Multiply the daily technical tickets by 5:
+$$54 \times 5 = 270\text{ technical tickets}$$
+
+**Answer:**
+* **54** technical tickets arrive each day.
+* **270** technical tickets arrive over 5 days.",5
+Reasoning - Logic Puzzle,"Three tasks A, B, and C must be completed. A must happen before B, and C must happen after B. What is the only valid order? Explain briefly.","The only valid order is **A, B, C**.
+
+**Explanation:** 
+* Since A must happen before B, A comes first ($A \rightarrow B$).
+* Since C must happen after B, C must come last. 
+* Putting these constraints together gives the sequence **A first, then B, and finally C**.",5

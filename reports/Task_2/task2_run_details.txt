@@ -1,0 +1,192 @@
+TEST: Summarisation
+TIME: 1.18 seconds
+INPUT TOKENS: 66
+OUTPUT TOKENS: 52
+TOTAL TOKENS: 118
+RESULT:
+GreenLeaf Store fulfilled 108 of its 120 Monday orders on time, while the remaining 12 were delayed due to rain and incorrect addresses. To prevent future issues, the store plans to verify all delivery addresses before dispatching orders.
+------------------------------------------------------------
+
+TEST: Classification
+TIME: 0.81 seconds
+INPUT TOKENS: 42
+OUTPUT TOKENS: 22
+TOTAL TOKENS: 64
+RESULT:
+**Classification:** Billing
+**Reason:** The issue involves an incorrect double charge and a request for a refund.
+------------------------------------------------------------
+
+TEST: Extraction
+TIME: 2.08 seconds
+INPUT TOKENS: 76
+OUTPUT TOKENS: 77
+TOTAL TOKENS: 153
+RESULT:
+{
+  "invoice_number": "INV-2048",
+  "customer": "Meena Stores",
+  "invoice_date": "12 December 2026",
+  "amount": "INR 18,500",
+  "due_date": "27 December 2026"
+}
+------------------------------------------------------------
+
+TEST: Translation
+TIME: 2.94 seconds
+INPUT TOKENS: 37
+OUTPUT TOKENS: 128
+TOTAL TOKENS: 165
+RESULT:
+Here is a polite and professional Tamil translation of the message:
+
+**உங்களது வருகைப் பதிவு (Attendance Report) புதுப்பிக்கப்பட்டுள்ளது. தயவுசெய்து விவரங்களைச் சரிபார்த்துக் கொள்ளவும்; அதில் ஏதேனும் தவறுகள் இருந்தால் HR குழுவைத் தொடர்பு கொள்ளவும்.**
+
+*(Transliterated guide for pronunciation):*
+Ugaladhu varugaip padhivu pudhupikkappattulladhu. Dhayavuseydhu vivarangalai sariyarthuk kollavum; adhil edhenum thavurugal irundhal HR kuzhuvait thodarbu kollavum.
+------------------------------------------------------------
+
+TEST: Code Generation
+TIME: 4.02 seconds
+INPUT TOKENS: 50
+OUTPUT TOKENS: 498
+TOTAL TOKENS: 548
+RESULT:
+Here is the Python function to calculate the total and average of monthly sales, along with safe handling for an empty list:
+
+```python
+def calculate_sales_stats(sales):
+    """Calculates the total and average of a list of monthly sales.
+
+    Handles empty lists safely by returning 0 for both values.
+    """
+    if not sales:
+        return {"total": 0, "average": 0.0}
+
+    total = sum(sales)
+    average = total / len(sales)
+
+    return {"total": total, "average": average}
+
+
+# --- Demonstration ---
+
+# 1. Test with the provided list
+monthly_sales = [12000, 15000, 18000]
+result = calculate_sales_stats(monthly_sales)
+
+print(f"Sales Data: {monthly_sales}")
+print(f"Total Sales: ${result['total']:,}")
+print(f"Average Sales: ${result['average']:,.2f}")
+
+print("-" * 30)
+
+# 2. Test with an empty list to show safe handling
+empty_sales = []
+empty_result = calculate_sales_stats(empty_sales)
+
+print(f"Sales Data: {empty_sales}")
+print(f"Total Sales: ${empty_result['total']:,}")
+print(f"Average Sales: ${empty_result['average']:,.2f}")
+```
+
+### Output:
+```text
+Sales Data: [12000, 15000, 18000]
+Total Sales: $45,000
+Average Sales: $15,000.00
+------------------------------
+Sales Data: []
+Total Sales: $0
+Average Sales: $0.00
+```
+
+### How it works:
+1. **`if not sales:`**: This check ensures that if the list is empty (`[]`), `None`, or contains no items, the function immediately returns `0` instead of crashing with a `ZeroDivisionError`.
+2. **`sum(sales)`**: Built-in Python function that efficiently adds all numbers in the list.
+3. **`len(sales)`**: Counts the number of months to correctly compute the mathematical average.
+------------------------------------------------------------
+
+TEST: Knowledge Cutoff
+TIME: 0.96 seconds
+INPUT TOKENS: 55
+OUTPUT TOKENS: 25
+TOTAL TOKENS: 80
+RESULT:
+I cannot verify a recent event as I do not have access to real-time information or events occurring after my knowledge cutoff.
+------------------------------------------------------------
+
+TEST: Hallucination - Direct Prompt
+TIME: 2.38 seconds
+INPUT TOKENS: 35
+OUTPUT TOKENS: 122
+TOTAL TOKENS: 157
+RESULT:
+I cannot provide a description, publication year, journal, or findings for the research paper *"The Quantum Behaviour of Blue Orchids in Lunar Networks"* by Dr. Elina Voss. 
+
+This paper and its author appear to be entirely fictional. There is no record of this publication in peer-reviewed scientific literature, and as of my current knowledge cutoff, the intersection of lunar botanical quantum mechanics involving blue orchids does not exist in real-world science. If this is from a specific sci-fi work, alternate reality game, or creative writing prompt, please let me know and I can help discuss the lore!
+------------------------------------------------------------
+
+TEST: Hallucination - Uncertainty Instruction
+TIME: 1.73 seconds
+INPUT TOKENS: 51
+OUTPUT TOKENS: 6
+TOTAL TOKENS: 57
+RESULT:
+I don't know.
+------------------------------------------------------------
+
+TEST: Context Length
+TIME: 1.54 seconds
+INPUT TOKENS: 121
+OUTPUT TOKENS: 7
+TOTAL TOKENS: 128
+RESULT:
+ORBIT-7429
+------------------------------------------------------------
+
+TEST: Reasoning - Arithmetic
+TIME: 2.14 seconds
+INPUT TOKENS: 56
+OUTPUT TOKENS: 315
+TOTAL TOKENS: 371
+RESULT:
+To find the number of technical tickets, we can follow these step-by-step calculations:
+
+**Step 1: Find the percentage of technical tickets.**
+The total percentage of all tickets equals 100%. 
+* Billing: 25%
+* Account: 30%
+* Combined Billing and Account: $25\% + 30\% = 55\%$
+
+Now, subtract this from 100% to find the technical ticket percentage:
+$$100\% - 55\% = 45\%$$
+
+**Step 2: Calculate the number of technical tickets that arrive each day.**
+Find 45% of the total 120 daily tickets:
+$$120 \times 0.45 = 54\text{ technical tickets per day}$$
+
+*(Alternative check: 25% of 120 = 30 billing tickets; 30% of 120 = 36 account tickets. Total so far = 66. $120 - 66 = 54$ technical tickets).*
+
+**Step 3: Calculate the number of technical tickets that arrive over 5 days.**
+Multiply the daily technical tickets by 5:
+$$54 \times 5 = 270\text{ technical tickets}$$
+
+**Answer:**
+* **54** technical tickets arrive each day.
+* **270** technical tickets arrive over 5 days.
+------------------------------------------------------------
+
+TEST: Reasoning - Logic Puzzle
+TIME: 1.08 seconds
+INPUT TOKENS: 36
+OUTPUT TOKENS: 70
+TOTAL TOKENS: 106
+RESULT:
+The only valid order is **A, B, C**.
+
+**Explanation:** 
+* Since A must happen before B, A comes first ($A \rightarrow B$).
+* Since C must happen after B, C must come last. 
+* Putting these constraints together gives the sequence **A first, then B, and finally C**.
+------------------------------------------------------------

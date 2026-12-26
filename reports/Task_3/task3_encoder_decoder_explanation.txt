@@ -1,0 +1,7 @@
+ENCODER-ONLY VS DECODER-ONLY AND WHY TRANSFORMERS REPLACED RNNs
+1. Encoder-only models such as BERT read the full input context and are useful for classification, search and masked-word prediction.
+2. Decoder-only models such as GPT predict the next token using previously generated tokens and are useful for text generation.
+3. Encoder models use bidirectional attention, while decoder models use causal attention to prevent access to future tokens.
+4. Transformers use attention to connect tokens directly, helping them model long-range relationships.
+5. Unlike sequential RNN processing, transformer operations can be parallelised across tokens during training.
+6. Transformers also support efficient scaling and multi-head attention, although they can require substantial memory and compute.

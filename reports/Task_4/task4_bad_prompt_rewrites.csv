@@ -1,0 +1,29 @@
+﻿example,bad_prompt,bad_prompt_output,improved_prompt,improved_prompt_output
+Bad prompt 1,Classify this.,"It looks like you forgot to include the text, image, or data you want me to classify! 
+
+Please provide the content, and let me know what categories or criteria you'd like me to use (e.g., sentiment analysis, topic categorization, spam detection, language, etc.).","Classify the support ticket into Billing, Technical, or Account and High, Medium, or Low priority. Return only JSON with category and priority keys. Ticket: I was charged twice.","```json
+{
+  ""category"": ""Billing"",
+  ""priority"": ""High""
+}
+```"
+Bad prompt 2,Get details from this resume.,"It looks like you forgot to attach or paste the resume! 
+
+Please copy and paste the resume text into the chat, and I will gladly extract the details for you (such as contact info, work experience, education, skills, etc.).","Extract name, skills as a list, and years_experience as a number from the resume. Do not guess missing facts. Return valid JSON only. Resume: Priya has 3 years of Python and SQL experience.","```json
+{
+  ""name"": ""Priya"",
+  ""skills"": [
+    ""Python"",
+    ""SQL""
+  ],
+  ""years_experience"": 3
+}
+```"
+Bad prompt 3,Write a response to this customer.,"It looks like you forgot to include the customer's message! 
+
+Please paste the customer's message here, and let me know a few details (like your business name, the outcome you want to provide, or the tone you'd like to use), and I'll write the perfect response for you.","Write a polite, concise support reply acknowledging the customer's issue. Do not promise a refund or resolution unless confirmed. Keep it under 60 words. Customer: My payment was taken twice.","Hello, 
+
+Thank you for reaching out, and I apologize for the frustration caused by the double charge. I completely understand your concern and am looking into your account right now to investigate what happened. I will follow up with an update as soon as possible. 
+
+Best regards,  
+Support Team"

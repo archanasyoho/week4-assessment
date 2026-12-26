@@ -1,0 +1,96 @@
+﻿problem_id,condition,expected_answer,predicted_answer,correct,response
+W01,without_step_instruction,22,22,True,"To find the total cost, calculate the cost of the notebooks and pens separately and then add them together:
+
+1. **Cost of the notebooks:** 3 notebooks × $4 each = $12
+2. **Cost of the pens:** 5 pens × $2 each = $10
+3. **Total cost:** $12 + $10 = $22
+
+**Final Answer:**
+$22"
+W01,with_step_instruction,22,22,True,"Step 1: Calculate the total cost of the notebooks.
+3 notebooks $\times$ $4 per notebook = $12
+
+Step 2: Calculate the total cost of the pens.
+5 pens $\times$ $2 per pen = $10
+
+Step 3: Add the cost of the notebooks and the pens together to find the total cost.
+$12 (notebooks) + $10 (pens) = $22
+
+**Final Answer:**
+$22
+
+**Explanation:** 
+Multiply the quantity of each item by its respective price (3 × $4 for notebooks, 5 × $2 for pens) and then add the two totals together ($12 + $10 = $22)."
+W02,without_step_instruction,15,15,True,"**Final Answer:**
+15 passengers
+
+**Brief Explanation:**
+1. Start with the initial number of passengers: $18$
+2. Subtract the passengers who get off: $18 - 7 = 11$
+3. Add the passengers who get on: $11 + 4 = 15$"
+W02,with_step_instruction,15,15,True,"Step 1: Start with the initial number of passengers on the bus, which is 18.
+Step 2: Subtract the number of passengers who get off at the stop ($18 - 7 = 11$).
+Step 3: Add the number of passengers who get on the bus ($11 + 4 = 15$).
+
+Final Answer: 15
+
+Explanation: 
+The bus starts with 18 passengers. When 7 get off, the count drops to 11. When 4 more get on, the count increases to 15."
+W03,without_step_instruction,36,36,True,"**Answer:** 
+36 tasks
+
+**Explanation:**
+First, find the rate at which the team completes tasks per day:
+24 tasks / 6 days = 4 tasks per day.
+
+Then, multiply the daily rate by the new number of days (9 days):
+4 tasks/day × 9 days = 36 tasks."
+W03,with_step_instruction,36,36,True,"**Step-by-step reasoning:**
+
+1. **Find the rate of work per day:** 
+   The team completes 24 tasks in 6 days. 
+   Rate = $\frac{24 \text{ tasks}}{6 \text{ days}} = 4 \text{ tasks per day}$.
+
+2. **Calculate the tasks completed in 9 days:** 
+   Multiply the daily rate by the new number of days.
+   Tasks = $4 \text{ tasks/day} \times 9 \text{ days} = 36 \text{ tasks}$.
+
+**Final Answer:**
+36 tasks
+
+**Brief Explanation:**
+First, determine how many tasks the team completes in a single day by dividing the total tasks by the number of days (24 ÷ 6 = 4 tasks/day). Then, multiply that daily rate by 9 days (4 × 9 = 36)."
+W04,without_step_instruction,Sam,Sam,True,"**Answer:** Sam
+
+**Explanation:** 
+Based on the clues:
+1. Mina is older than Ravi (Mina > Ravi).
+2. Ravi is older than Sam (Ravi > Sam).
+
+Putting this in order from oldest to youngest: Mina > Ravi > Sam. Therefore, Sam is the youngest."
+W04,with_step_instruction,Sam,Sam,True,"**Step-by-step reasoning:**
+1. We know Mina is older than Ravi (Mina > Ravi).
+2. We know Ravi is older than Sam (Ravi > Sam).
+3. Combining these inequalities gives us the order from oldest to youngest: Mina > Ravi > Sam.
+4. Therefore, Sam is at the bottom of the age hierarchy.
+
+**Final Answer:**
+Sam
+
+**Explanation:**
+Since Mina is older than Ravi, and Ravi is older than Sam, Sam comes last in the age order, making him the youngest."
+W05,without_step_instruction,It is red,It is red,True,"**Answer:**
+The flower is red.
+
+**Explanation:**
+Since all roses in the box are red, and that specific flower is a rose, it must follow the rule that applies to all roses in the box and be red."
+W05,with_step_instruction,It is red,It is red,True,"**Step-by-step thinking:**
+1. Premise 1: All roses in the box are red.
+2. Premise 2: One flower in the box is a rose.
+3. Conclusion: Since it is a rose, and all roses in the box are red, it must follow that this specific flower is red.
+
+**Final Answer:**
+The flower is red.
+
+**Brief Explanation:**
+Because the flower belongs to the category of roses, and the absolute rule is that every rose in the box is red, that specific flower must also be red."

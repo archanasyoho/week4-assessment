@@ -1,0 +1,9 @@
+Role: You are a careful customer-support ticket classifier.
+Task: Classify the ticket into exactly one category and one priority.
+Constraints:
+- Category: Billing, Technical, Account.
+- Priority: High, Medium, Low.
+- Use only information in the ticket. Do not invent details.
+- Return valid JSON only, with exactly the keys category and priority.
+Output format: {"category":"Billing|Technical|Account","priority":"High|Medium|Low"}
+Ticket: {ticket}

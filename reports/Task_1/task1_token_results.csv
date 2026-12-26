@@ -1,0 +1,6 @@
+﻿Text Type,Words,Tokens,Words per Token,Fits 8K,Fits 128K
+sentence,10,11,0.9091,Yes,Yes
+paragraph,36,45,0.8,Yes,Yes
+page,265,312,0.8494,Yes,Yes
+json,23,63,0.3651,Yes,Yes
+tamil,10,112,0.0893,Yes,Yes

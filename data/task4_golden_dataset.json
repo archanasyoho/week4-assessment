@@ -1,0 +1,226 @@
+{
+  "tickets": [
+    {
+      "id": "T01",
+      "text": "I was charged twice for my monthly subscription. Please refund the duplicate payment.",
+      "expected": {
+        "category": "Billing",
+        "priority": "High"
+      }
+    },
+    {
+      "id": "T02",
+      "text": "The invoice shows an incorrect tax amount for this month.",
+      "expected": {
+        "category": "Billing",
+        "priority": "Medium"
+      }
+    },
+    {
+      "id": "T03",
+      "text": "My card was declined even though the bank says it is active.",
+      "expected": {
+        "category": "Billing",
+        "priority": "High"
+      }
+    },
+    {
+      "id": "T04",
+      "text": "Please send me a copy of the receipt for last week's payment.",
+      "expected": {
+        "category": "Billing",
+        "priority": "Low"
+      }
+    },
+    {
+      "id": "T05",
+      "text": "I want to change the payment method used for my next renewal.",
+      "expected": {
+        "category": "Billing",
+        "priority": "Low"
+      }
+    },
+    {
+      "id": "T06",
+      "text": "The mobile app crashes whenever I open the reports page.",
+      "expected": {
+        "category": "Technical",
+        "priority": "High"
+      }
+    },
+    {
+      "id": "T07",
+      "text": "The website keeps showing a blank screen after I sign in.",
+      "expected": {
+        "category": "Technical",
+        "priority": "High"
+      }
+    },
+    {
+      "id": "T08",
+      "text": "The export button downloads an empty CSV file.",
+      "expected": {
+        "category": "Technical",
+        "priority": "Medium"
+      }
+    },
+    {
+      "id": "T09",
+      "text": "Notifications are arriving several hours late.",
+      "expected": {
+        "category": "Technical",
+        "priority": "Medium"
+      }
+    },
+    {
+      "id": "T10",
+      "text": "The dashboard takes a long time to load every morning.",
+      "expected": {
+        "category": "Technical",
+        "priority": "Low"
+      }
+    },
+    {
+      "id": "T11",
+      "text": "I cannot reset my password because the reset email never arrives.",
+      "expected": {
+        "category": "Account",
+        "priority": "High"
+      }
+    },
+    {
+      "id": "T12",
+      "text": "Please update the email address associated with my account.",
+      "expected": {
+        "category": "Account",
+        "priority": "Medium"
+      }
+    },
+    {
+      "id": "T13",
+      "text": "My account is locked and I cannot access my workspace.",
+      "expected": {
+        "category": "Account",
+        "priority": "High"
+      }
+    },
+    {
+      "id": "T14",
+      "text": "How can I change the display name on my profile?",
+      "expected": {
+        "category": "Account",
+        "priority": "Low"
+      }
+    },
+    {
+      "id": "T15",
+      "text": "I need to deactivate an old user profile.",
+      "expected": {
+        "category": "Account",
+        "priority": "Low"
+      }
+    }
+  ],
+  "resumes": [
+    {
+      "id": "R01",
+      "text": "Ananya Rao is a Python developer with 4 years of experience. Skills include Python, Django, PostgreSQL, REST APIs and Git.",
+      "expected": {
+        "name": "Ananya Rao",
+        "skills": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "REST APIs",
+          "Git"
+        ],
+        "years_experience": 4
+      }
+    },
+    {
+      "id": "R02",
+      "text": "Rahul Menon has worked for 2.5 years as a data analyst. He uses SQL, Excel, Power BI and Python for reporting.",
+      "expected": {
+        "name": "Rahul Menon",
+        "skills": [
+          "SQL",
+          "Excel",
+          "Power BI",
+          "Python"
+        ],
+        "years_experience": 2.5
+      }
+    },
+    {
+      "id": "R03",
+      "text": "Meera Iyer is a UI developer with 5 years of experience in JavaScript, React, HTML, CSS and Figma.",
+      "expected": {
+        "name": "Meera Iyer",
+        "skills": [
+          "JavaScript",
+          "React",
+          "HTML",
+          "CSS",
+          "Figma"
+        ],
+        "years_experience": 5
+      }
+    },
+    {
+      "id": "R04",
+      "text": "Karthik Das has 3 years of experience in cloud support. His skills are AWS, Linux, Docker and troubleshooting.",
+      "expected": {
+        "name": "Karthik Das",
+        "skills": [
+          "AWS",
+          "Linux",
+          "Docker",
+          "troubleshooting"
+        ],
+        "years_experience": 3
+      }
+    },
+    {
+      "id": "R05",
+      "text": "Sara Khan is a machine learning engineer with 1.5 years of experience using Python, scikit-learn, pandas and TensorFlow.",
+      "expected": {
+        "name": "Sara Khan",
+        "skills": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "TensorFlow"
+        ],
+        "years_experience": 1.5
+      }
+    }
+  ],
+  "word_problems": [
+    {
+      "id": "W01",
+      "question": "A notebook costs $4. A pen costs $2. What is the total cost of 3 notebooks and 5 pens?",
+      "answer": "22"
+    },
+    {
+      "id": "W02",
+      "question": "A bus has 18 passengers. At the next stop 7 get off and 4 get on. How many passengers are on the bus now?",
+      "answer": "15"
+    },
+    {
+      "id": "W03",
+      "question": "A team completes 24 tasks in 6 days at a constant rate. How many tasks will it complete in 9 days?",
+      "answer": "36"
+    },
+    {
+      "id": "W04",
+      "question": "Mina is older than Ravi. Ravi is older than Sam. Who is the youngest?",
+      "answer": "Sam"
+    },
+    {
+      "id": "W05",
+      "question": "All roses in a box are red. One flower in the box is a rose. What can you conclude about that flower?",
+      "answer": "It is red"
+    }
+  ],
+  "creative_prompt": "Write a short, friendly 2-sentence welcome message for a new customer joining a productivity app. Avoid emojis."
+}

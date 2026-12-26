@@ -1,0 +1,7 @@
+WEEK 4 - TASK 2: FIVE BUSINESS APPLICATION SAFEGUARDS
+
+1. Validate model outputs before using them. Check required fields, data types, ranges and formats.
+2. Ground answers in approved company documents and provide source references where possible.
+3. Protect sensitive information. Minimise personal data in prompts and enforce access controls.
+4. Use human review and escalation for high-impact, uncertain or low-confidence responses.
+5. Monitor quality, errors and model changes. Keep logs, test regularly and provide a fallback when the model fails.

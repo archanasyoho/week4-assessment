@@ -1,0 +1,10 @@
+{
+  "business_case": "GreenLeaf Store received 120 orders on Monday. Of these, 108 were delivered on time, 8 were delayed because of heavy rain, and 4 were delayed because of incorrect addresses. The store plans to verify delivery addresses before dispatch.",
+  "classification_case": "A customer says: 'I was charged twice for my monthly subscription. Please refund the extra charge.'",
+  "extraction_case": "Invoice INV-2048 was issued to Meena Stores on 12 December 2026. The invoice amount is INR 18,500 and payment is due on 27 December 2026.",
+  "translation_case": "Your attendance report has been updated. Please review the details and contact the HR team if you notice any incorrect information.",
+  "code_case": "Write a Python function that accepts a list of monthly sales amounts and returns the total and average. Handle an empty list safely. Demonstrate it with [12000, 15000, 18000].",
+  "long_context": "The operations team reviewed the weekly customer-service report. The sales department recorded a steady increase in product enquiries. The finance team checked pending invoices. The technical team resolved several login issues. The support team updated its response templates. The office arranged a staff training session for the next month. The special project reference code recorded in this report is ORBIT-7429. The logistics team reviewed delivery delays caused by weather. The HR team updated employee contact records. The monthly summary was shared with department managers.",
+  "arithmetic_problem": "A company receives 120 support tickets each day. 25% are billing tickets and 30% are account tickets. All remaining tickets are technical. How many technical tickets arrive each day, and how many arrive over 5 days? Show the calculation.",
+  "logic_problem": "Three tasks A, B, and C must be completed. A must happen before B, and C must happen after B. What is the only valid order? Explain briefly."
+}

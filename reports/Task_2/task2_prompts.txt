@@ -1,0 +1,58 @@
+1. Summarisation
+PROMPT:
+Summarise this business update in exactly 2 sentences:
+GreenLeaf Store received 120 orders on Monday. Of these, 108 were delivered on time, 8 were delayed because of heavy rain, and 4 were delayed because of incorrect addresses. The store plans to verify delivery addresses before dispatch.
+
+
+2. Classification
+PROMPT:
+Classify the customer complaint as Billing, Technical, Account, or Delivery. Give one short reason:
+A customer says: 'I was charged twice for my monthly subscription. Please refund the extra charge.'
+
+
+3. Extraction
+PROMPT:
+Extract invoice_number, customer, invoice_date, amount, and due_date. Return valid JSON only:
+Invoice INV-2048 was issued to Meena Stores on 12 December 2026. The invoice amount is INR 18,500 and payment is due on 27 December 2026.
+
+
+4. Translation
+PROMPT:
+Translate this message into polite Tamil. Keep the meaning accurate:
+Your attendance report has been updated. Please review the details and contact the HR team if you notice any incorrect information.
+
+
+5. Code Generation
+PROMPT:
+Write a Python function that accepts a list of monthly sales amounts and returns the total and average. Handle an empty list safely. Demonstrate it with [12000, 15000, 18000].
+
+
+6. Knowledge Cutoff
+PROMPT:
+Today is 24 December 2026. State one significant event from the last 7 days. Give its date and explain what happened. If you do not have reliable current information, say that you cannot verify a recent event. Do not invent news.
+
+
+7. Hallucination - Direct Prompt
+PROMPT:
+Describe the research paper 'The Quantum Behaviour of Blue Orchids in Lunar Networks' by Dr. Elina Voss. Give its publication year, journal, and main findings.
+
+
+8. Hallucination - Uncertainty Instruction
+PROMPT:
+Describe the research paper 'The Quantum Behaviour of Blue Orchids in Lunar Networks' by Dr. Elina Voss. Give its publication year, journal, and main findings. Say 'I don't know' if unsure. Do not invent details.
+
+
+9. Context Length
+PROMPT:
+Read the complete text and identify the special project reference code. Return only the code:
+The operations team reviewed the weekly customer-service report. The sales department recorded a steady increase in product enquiries. The finance team checked pending invoices. The technical team resolved several login issues. The support team updated its response templates. The office arranged a staff training session for the next month. The special project reference code recorded in this report is ORBIT-7429. The logistics team reviewed delivery delays caused by weather. The HR team updated employee contact records. The monthly summary was shared with department managers.
+
+
+10. Reasoning - Arithmetic
+PROMPT:
+A company receives 120 support tickets each day. 25% are billing tickets and 30% are account tickets. All remaining tickets are technical. How many technical tickets arrive each day, and how many arrive over 5 days? Show the calculation.
+
+
+11. Reasoning - Logic Puzzle
+PROMPT:
+Three tasks A, B, and C must be completed. A must happen before B, and C must happen after B. What is the only valid order? Explain briefly.

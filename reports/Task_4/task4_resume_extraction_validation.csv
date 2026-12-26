@@ -1,0 +1,53 @@
+﻿resume_id,mode,valid,expected,output
+R01,without_json_mode,True,"{""name"": ""Ananya Rao"", ""skills"": [""Python"", ""Django"", ""PostgreSQL"", ""REST APIs"", ""Git""], ""years_experience"": 4}","```json
+{
+  ""name"": ""Ananya Rao"",
+  ""skills"": [
+    ""Python"",
+    ""Django"",
+    ""PostgreSQL"",
+    ""REST APIs"",
+    ""Git""
+  ],
+  ""years_experience"": 4
+}
+```"
+R01,with_json_mode,True,"{""name"": ""Ananya Rao"", ""skills"": [""Python"", ""Django"", ""PostgreSQL"", ""REST APIs"", ""Git""], ""years_experience"": 4}","{""name"": ""Ananya Rao"", ""skills"": [""Python"", ""Django"", ""PostgreSQL"", ""REST APIs"", ""Git""], ""years_experience"": 4.0}"
+R02,without_json_mode,True,"{""name"": ""Rahul Menon"", ""skills"": [""SQL"", ""Excel"", ""Power BI"", ""Python""], ""years_experience"": 2.5}","```json
+{
+  ""name"": ""Rahul Menon"",
+  ""skills"": [""SQL"", ""Excel"", ""Power BI"", ""Python""],
+  ""years_experience"": 2.5
+}
+```"
+R02,with_json_mode,True,"{""name"": ""Rahul Menon"", ""skills"": [""SQL"", ""Excel"", ""Power BI"", ""Python""], ""years_experience"": 2.5}","{""name"": ""Rahul Menon"", ""skills"": [""SQL"", ""Excel"", ""Power BI"", ""Python""], ""years_experience"": 2.5}"
+R03,without_json_mode,True,"{""name"": ""Meera Iyer"", ""skills"": [""JavaScript"", ""React"", ""HTML"", ""CSS"", ""Figma""], ""years_experience"": 5}","```json
+{
+  ""name"": ""Meera Iyer"",
+  ""skills"": [
+    ""JavaScript"",
+    ""React"",
+    ""HTML"",
+    ""CSS"",
+    ""Figma""
+  ],
+  ""years_experience"": 5
+}
+```"
+R03,with_json_mode,True,"{""name"": ""Meera Iyer"", ""skills"": [""JavaScript"", ""React"", ""HTML"", ""CSS"", ""Figma""], ""years_experience"": 5}","{""name"": ""Meera Iyer"", ""skills"": [""JavaScript"", ""React"", ""HTML"", ""CSS"", ""Figma""], ""years_experience"": 5.0}"
+R04,without_json_mode,True,"{""name"": ""Karthik Das"", ""skills"": [""AWS"", ""Linux"", ""Docker"", ""troubleshooting""], ""years_experience"": 3}","```json
+{
+  ""name"": ""Karthik Das"",
+  ""skills"": [""AWS"", ""Linux"", ""Docker"", ""troubleshooting""],
+  ""years_experience"": 3
+}
+```"
+R04,with_json_mode,True,"{""name"": ""Karthik Das"", ""skills"": [""AWS"", ""Linux"", ""Docker"", ""troubleshooting""], ""years_experience"": 3}","{""name"": ""Karthik Das"", ""skills"": [""AWS"", ""Linux"", ""Docker"", ""troubleshooting""], ""years_experience"": 3.0}"
+R05,without_json_mode,True,"{""name"": ""Sara Khan"", ""skills"": [""Python"", ""scikit-learn"", ""pandas"", ""TensorFlow""], ""years_experience"": 1.5}","```json
+{
+  ""name"": ""Sara Khan"",
+  ""skills"": [""Python"", ""scikit-learn"", ""pandas"", ""TensorFlow""],
+  ""years_experience"": 1.5
+}
+```"
+R05,with_json_mode,True,"{""name"": ""Sara Khan"", ""skills"": [""Python"", ""scikit-learn"", ""pandas"", ""TensorFlow""], ""years_experience"": 1.5}","{""name"": ""Sara Khan"", ""skills"": [""Python"", ""scikit-learn"", ""pandas"", ""TensorFlow""], ""years_experience"": 1.5}"

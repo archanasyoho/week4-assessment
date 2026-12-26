@@ -1,0 +1,5 @@
+﻿Model Family,Owner,Weights,Example Model,Context Window,Strengths,Official Source
+GPT,OpenAI,Closed / proprietary,GPT-6.2 Sol,"1,050,000 tokens","Reasoning, coding, text/image input, function calling and structured outputs",https://developers.openai.com/api/docs/models/gpt-6.2-sol
+Claude,Anthropic,Closed / proprietary,Claude Sonnet 5.5,"1,000,000 tokens","Coding, knowledge work, long-context processing and adaptive reasoning",https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+Llama,Meta,Open weights (Meta license applies),Llama 4 Scout,"Up to 10,000,000 tokens","Custom deployment, customization, multimodal understanding and long-context use",https://ai.meta.com/blog/llama-4-multimodal-intelligence/
+Gemini,Google DeepMind,Closed / proprietary,Gemini 4 Hydrogen,"Up to 1,000,000 combined input/output tokens","Multimodal text, image, audio and video input; fast execution and agentic workflows",https://deepmind.google/models/model-cards/gemini-4-hydrogen/

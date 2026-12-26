@@ -1,0 +1,27 @@
+WEEK 4 - TASK 1: MODEL RECOMMENDATIONS
+
+PUBLIC CUSTOMER-SUPPORT BOT - GPT-6.2 Sol
+1. GPT-6.2 Sol is available through a hosted API.
+2. It supports function calling to connect approved support tools.
+3. Structured outputs help return consistent response formats.
+4. Its reasoning and text-generation capabilities can answer questions and summarize issues.
+5. Use approved company knowledge and human escalation for sensitive or unresolved cases.
+
+PRIVATE ON-PREMISE DOCUMENT TOOL - Llama 4 Scout
+1. Llama 4 Scout provides downloadable open weights, subject to Meta's license.
+2. The organization can deploy it on infrastructure it controls.
+3. This can provide more control over private document processing and storage.
+4. Its long-context capability can help with large document collections, depending on deployment.
+5. Check license terms, hardware, access controls, security and performance before deployment.
+
+NOTES
+Open weights do not mean unrestricted open-source use. Review the license.
+Context limits can vary by model version and hosting provider.
+Recommendations are based on the stated use cases, not a universal model ranking.
+
+COST PRICING CHECK
+The prices configured in the token and cost script are assumptions and should be verified
+against the selected provider's current official pricing before being presented as live rates.
+For 1,000 chats/day, 1,500 input tokens and 400 output tokens per chat:
+Daily estimated cost = (1.5 x $2) + (0.4 x $10) = $7.00
+30-day estimated cost = $210.00

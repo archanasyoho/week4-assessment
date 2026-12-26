@@ -1,0 +1,24 @@
+WEEK 4 - TASK 4: PROMPT ENGINEERING TOOLKIT
+Model used: gemini-3.5-flash-lite
+
+1. Classification accuracy
+v1_basic: 12/15 (80.0%)
+v2_structured: 12/15 (80.0%)
+v3_few_shot: 12/15 (80.0%)
+
+2. Word-problem comparison
+Without step instruction: 5/5
+With step instruction: 5/5
+
+3. Sampling experiment
+See task4_sampling_comparison.csv for 5 runs at each temperature and top-p setting.
+Compare response variety and consistency when reviewing the rows.
+
+4. Resume extraction validation
+Invalid without JSON mode: 0/5
+Invalid with JSON mode: 0/5
+
+5. Bad prompt rewrites
+3 bad prompts and improved versions are saved in task4_bad_prompt_rewrites.csv.
+
+Note: Accuracy is measured against the expected labels in the supplied golden dataset.

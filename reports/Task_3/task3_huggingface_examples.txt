@@ -1,0 +1,13 @@
+BERT FILL-MASK EXAMPLE
+Input: The capital of France is [MASK].
+Top predictions:
+paris: 0.4168
+lille: 0.0714
+lyon: 0.0634
+marseille: 0.0444
+tours: 0.0303
+
+GPT-2 TEXT-GENERATION EXAMPLE
+Prompt: Artificial intelligence is
+Generated text:
+Artificial intelligence is a new field of research that has been in the works for a while now. It is a field that has been in the works for a while now

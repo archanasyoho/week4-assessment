@@ -1,0 +1,4 @@
+﻿prompt_version,correct,total,accuracy_percent
+v1_basic,12,15,80.0
+v2_structured,12,15,80.0
+v3_few_shot,12,15,80.0
