@@ -82,5 +82,5 @@ Generated outputs are saved under the respective folders in `reports/Task_1` thr
 - Task 1 uses local calculations and does not require an API key.
 - Tasks 2 and 4 use the Gemini API.
 - Task 3 uses NumPy and Matplotlib and may download Hugging Face models for its examples.
-- Task 1 token counts use `tiktoken` with `cl100k_base`; counts may vary across tokenizers.
+- Task 1 token counts use `tiktoken`. counts may vary across tokenizers.
 - Cost estimates are based on the configured assumptions and should not be treated as live provider prices.
